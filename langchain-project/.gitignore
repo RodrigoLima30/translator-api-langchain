@@ -1,0 +1,59 @@
+.env
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Testing
+.pytest_cache/
+.tox/
+
+# Coverage
+.coverage
+htmlcov/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints
+
+# Env files
+.env.local
+.env.*.local
+
+# Logs
+*.log
+
+# SQLite / DB files
+*.sqlite3
+*.db
+
+# Misc
+.mypy_cache/
+.ruff_cache/
+.cache/
+*.pem
+*.key
+*.env
+.venv/
